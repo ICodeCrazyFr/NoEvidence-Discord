@@ -19,7 +19,7 @@
     "description": "Explicit sexual content that references minors or underage persons (high-confidence).",
     "severity": "high",
     "patterns": [
-      "(?si)(?:\\b(13|14|15|16|17)\\b[\s\S]{0,100}?\\b(?:sex|nude|porn|xxx|fuck|rape|oral)\\b)",
+      "(?si)(?:\\b(13|14|15|16|17)\\b[\\s\\S]{0,100}?\\b(?:sex|nude|porn|xxx|fuck|rape|oral)\\b)",
       "(?i)\\b(underage|minors?|young\\s+(?:girl|boy|teen))\\b",
       "(?i)\\b(13|14|15|16|17)\\s*(?:year|yr|yo|years?)\\b"
     ],
@@ -86,7 +86,7 @@
       "(?i)\\b(discord(?:gift|giftcard)|discord-claim|discordgift)\\b",
       "(?i)\\bfree\\s+(?:nitro|giftcard|money|robux)\\b",
       "(?i)\\b(click\\s+here|claim\\s+your)\\b.*https?://",
-      "https?://(?:bit\\.?ly|tinyurl\\.|goo\\.?gl|t\.co|ow\.ly)/"
+      "https?://(?:bit\\.?ly|tinyurl\\.|goo\\.?gl|t\\.co|ow\\.ly)/"
     ],
     "sample_triggers": [
       "Free nitro! go to discord.gift/xyz",
